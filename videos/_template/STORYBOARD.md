@@ -11,40 +11,53 @@
 
 ## الشخصيات المشاركة (من `../../generic/characters/`)
 - `donkey_worker` — حمار شغل
-- `<أضف باقي الشخصيات هنا من generic/CHARACTERS.md>`
+- `<أضف باقي الشخصيات من generic/CHARACTERS.md>`
 
 ## العناصر الخاصة بهذه الحلقة فقط (`assets/`)
-- `assets/<prop_name>.jpg` — <وصف أي عنصر خاص بالحلقة مثل: لافتة / وحش / جهاز غريب>
+- `assets/<prop_name>.jpg` — <وصف أي عنصر خاص بالحلقة>
 
 ---
 
-## لوحة القصة (Scene-by-Scene Storyboard)
+## لوحة القصة والاسكتشات (Storyboard + Scratch Sketches)
+
+> **نصيحة:** يمكنك رسم اسكتش بدائي (Stick Figures + أسهم الكاميرا من [`generic/CAMERA_GUIDE.md`](../../generic/CAMERA_GUIDE.md)) وحفظه داخل `sketches/` ثم تشغيل `.\compile_prompts.ps1 -Episode "<NNN_episode_slug>"` لتوليد كل البرومبتات الجاهزة تلقائياً.
+
+| المشهد | الاسكتش اليدوي (اختياري) | Keyframe النهائي | حركة الكاميرا (`camera_preset`) | المدة |
+| :---: | :--- | :--- | :--- | :---: |
+| **1** | `sketches/scene1_sketch.jpg` | `scenes/scene1.jpg` | `dolly_push_in` (`⊕`) | `10s` |
+| **2** | `sketches/scene2_sketch.jpg` | `scenes/scene2.jpg` | `whip_pan_reaction` (`↺`) | `10s` |
+| **3** | `sketches/scene3_sketch.jpg` | `scenes/scene3.jpg` | `pull_back_reveal` (`⊖`) | `10s` |
+
+---
 
 ### المشهد 1: <عنوان المشهد> (`0s – 10s`)
 - **الشخصيات:** `donkey_worker`
+- **الاسكتش اليدوي:** `sketches/scene1_sketch.jpg` *(اختياري — يُستخدم لتحديد أماكن الشخصيات والتكوين)*
 - **صورة المشهد المولّدة:** `scenes/scene1.jpg`
-- **حركة الكاميرا:** `Slow dolly push-in...`
+- **حركة الكاميرا:** `dolly_push_in` — *(أضف ملاحظة مخصصة مثل: يبدأ من المكتب ويقترب من وجه الحمار)*
 - **النصوص العربية (تُركّب في المونتاج):** —
 - **الصوت (Voice / SFX):** ...
-- **البرومبت (أضف Master Style Prompt من `generic/STYLE_BIBLE.md` في البداية):**
-  > 2D hand-drawn crayon and colored pencil sketch animation on a pure solid white background (#FFFFFF), rough black ink outlines, imperfect sketchy shading, minimalist whiteboard animation style, no 3D rendering, no realistic textures. ...
+- **وصف المشهد (Action):**
+  > ...
 
 ### المشهد 2: <عنوان المشهد> (`10s – 20s`)
 - **الشخصيات:** ...
+- **الاسكتش اليدوي:** `sketches/scene2_sketch.jpg`
 - **صورة المشهد المولّدة:** `scenes/scene2.jpg`
-- **حركة الكاميرا:** ...
+- **حركة الكاميرا:** `whip_pan_reaction`
 - **النصوص العربية (تُركّب في المونتاج):** ...
 - **الصوت (Voice / SFX):** ...
-- **البرومبت:**
+- **وصف المشهد (Action):**
   > ...
 
 ### المشهد 3: <عنوان المشهد — القفلة> (`20s – 30s`)
 - **الشخصيات:** ...
+- **الاسكتش اليدوي:** `sketches/scene3_sketch.jpg`
 - **صورة المشهد المولّدة:** `scenes/scene3.jpg`
-- **حركة الكاميرا:** ...
+- **حركة الكاميرا:** `pull_back_reveal`
 - **النصوص العربية (تُركّب في المونتاج):** ...
 - **الصوت (Voice / SFX):** ...
-- **البرومبت:**
+- **وصف المشهد (Action):**
   > ...
 
 ---

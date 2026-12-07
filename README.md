@@ -10,11 +10,16 @@
 homar_sho3l/
 ├── README.md                          # دليل القناة السريع (هذا الملف)
 ├── new_episode.ps1                    # سكربت إنشاء مجلد حلقة جديدة تلقائياً (002, 003, ...)
+├── compile_prompts.ps1                # مُجمّع البرومبتات التلقائي (اسكتش + شخصيات + حركة كاميرا)
 │
 ├── generic/                           # 🌍 الأصول المشتركة لكل الحلقات (World & Cast)
 │   ├── STYLE_BIBLE.md                 # قواعد الستايل اليدوي + برومبت تثبيت الستايل
 │   ├── CHARACTERS.md                  # تعريف جميع الشخصيات الثابتة ودورها ووصفها
 │   ├── characters.json                # بيانات الشخصيات بصيغة JSON للأتمتة والسكربتات
+│   ├── CAMERA_GUIDE.md                # دليل حركات الكاميرا + شرح رسم الاسكتش اليدوي كمرجع
+│   ├── camera_presets.json            # قوالب حركات الكاميرا الجاهزة للذكاء الاصطناعي
+│   ├── templates/
+│   │   └── sketch_frame_9x16.png      # قالب فارغ (9:16) لرسم اسكتشات المشاهد السريعة
 │   ├── world/
 │   │   └── office_world_map.jpg       # الصورة المرجعية الكاملة لعالم المكتب
 │   └── characters/                    # صورة مرجعية فردية نظيفة (#FFFFFF) لكل شخصية:
@@ -66,4 +71,6 @@ homar_sho3l/
 ## 4. روابط سريعة
 - قواعد الستايل وبرومبت التثبيت: [`generic/STYLE_BIBLE.md`](generic/STYLE_BIBLE.md)
 - قاموس الشخصيات وصورها الفردية: [`generic/CHARACTERS.md`](generic/CHARACTERS.md)
+- دليل حركات الكاميرا والاسكتش اليدوي: [`generic/CAMERA_GUIDE.md`](generic/CAMERA_GUIDE.md)
+- قالب رسم الاسكتش السريع (9:16): [`generic/templates/sketch_frame_9x16.png`](generic/templates/sketch_frame_9x16.png)
 - الحلقة 001 (القصة والملفات): [`videos/001_ai_monolith/STORYBOARD.md`](videos/001_ai_monolith/STORYBOARD.md)

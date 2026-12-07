@@ -18,12 +18,15 @@
       "duration_sec": 10,
       "characters": ["donkey_worker"],
       "episode_assets": [],
+      "sketch": "sketches/scene1_sketch.jpg",
       "keyframe_start": "scenes/scene1.jpg",
       "keyframe_end": null,
-      "camera_move": "Slow dolly push-in",
+      "camera_preset": "dolly_push_in",
+      "camera_notes": "Gliding past the paper stacks toward the tired grey donkey's face.",
+      "reserve_top_white_for_arabic": false,
       "arabic_overlays": [],
       "sfx": [],
-      "prompt": "2D hand-drawn crayon and colored pencil sketch animation on a pure solid white background (#FFFFFF), rough black ink outlines, imperfect sketchy shading, minimalist whiteboard animation style, no 3D rendering, no realistic textures. [DESCRIBE SCENE 1 ACTION HERE]"
+      "prompt": "[DESCRIBE SCENE 1 ACTION AND ACTING HERE — Style, Characters, and Camera Preset are injected automatically by compile_prompts.ps1]"
     }
   ],
   "output": "output/NNN_episode_slug_9x16.mp4"

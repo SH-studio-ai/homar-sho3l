@@ -1,0 +1,50 @@
+{
+  "formula": "[Shot Size] + [Camera Movement] + [Speed & Feel] + [Start -> End Target]",
+  "presets": {
+    "dolly_push_in": {
+      "symbol": "⊕",
+      "name_ar": "تقريب تدريجي للتركيز",
+      "prompt": "Medium shot, slow smooth dolly push-in moving steadily closer toward the main character's face with subtle foreground parallax."
+    },
+    "pull_back_reveal": {
+      "symbol": "⊖",
+      "name_ar": "تراجع للخلف لكشف المفاجأة",
+      "prompt": "Starts on a tight close-up, then executes a fast smooth cinematic pull-back revealing the full scene and massive surprise behind the character."
+    },
+    "low_angle_crane_up": {
+      "symbol": "↑",
+      "name_ar": "صعود درامي من أسفل لأعلى",
+      "prompt": "Low-angle wide shot starting at desk level, dramatic crane-up tilt sweeping upward to emphasize towering monumental scale."
+    },
+    "high_angle_crane_down": {
+      "symbol": "↓",
+      "name_ar": "نزول مهيب من أعلى لأسفل",
+      "prompt": "High-angle shot starting high above, slow ominous crane-down gliding smoothly downward onto the small trembling characters below."
+    },
+    "whip_pan_reaction": {
+      "symbol": "↺",
+      "name_ar": "التفاف خاطف لردة فعل كوميدية",
+      "prompt": "Starts on the first character, then snaps with a fast comedic whip-pan directly onto the reacting character with sharp comic timing."
+    },
+    "handheld_quake": {
+      "symbol": "⚡",
+      "name_ar": "اهتزاز زلزال أو صدمة عنيفة",
+      "prompt": "Intense handheld earthquake camera shake with frantic vibration, impact recoil, and sudden kinetic energy."
+    },
+    "track_side": {
+      "symbol": "→",
+      "name_ar": "تتبع جانبي مع حركة الشخصية",
+      "prompt": "Side-view medium shot, smooth lateral tracking camera gliding alongside the character moving across the pure white void."
+    },
+    "static_comedy_hold": {
+      "symbol": "▣",
+      "name_ar": "لقطة ثابتة للقفلة الكوميدية",
+      "prompt": "Locked-off static medium shot holding completely steady on the comedic punchline while characters animate expressively."
+    },
+    "orbit_dramatic": {
+      "symbol": "⟳",
+      "name_ar": "دوران جزئي درامي حول الشخصية",
+      "prompt": "Medium shot, slow smooth 30-degree curved camera arc orbiting gently around the character while keeping 2D hand-drawn crayon lines crisp."
+    }
+  }
+}
