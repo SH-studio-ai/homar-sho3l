@@ -1,0 +1,21 @@
+{
+  "model": "gemini-omni-1.2-flash",
+  "input": [
+    {
+      "type": "image",
+      "uri": "https://generativelanguage.googleapis.com/files/uebzvpi79uce",
+      "mime_type": "image/jpeg"
+    },
+    {
+      "type": "text",
+      "text": "Use this image as the starting frame. In a single unbroken 2D hand-drawn crayon and colored pencil sketch animation on a pure solid white background, preserve the exact character designs, rough black ink outlines, sketchy crayon shading, and the towering cracked stone AI monolith (no 3D rendering, no realistic textures). Cinematic slow ominous camera crane-down starting near the looming grey stone AI monument and sweeping smoothly down toward the terrified office animals prostrating flat on their stomachs on the white floor below. Led by the tired grey donkey in the foreground, all the animal coworkers (brown owl, orange squirrel, brown monkey, and crowned yellow-orange lion) shiver and tremble nervously in pure fear, their ears and limbs twitching rapidly while sketchy light-blue teardrop sweat drops fly off their heads. Lying flat on their bellies, they awkwardly reach their arms and hooves forward to frantically hammer their computer keyboards as sketchy error squiggles flicker nervously on the monitors. Sound design: deep ominous monolithic stone hum, frantic rapid nervous keyboard typing, comic trembling rattles, and crisp cartoon sweat-drop pops. No dialogue, no text except the stone letters AI."
+    }
+  ],
+  "response_format": {
+    "type": "video",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": "10s",
+    "delivery": "uri"
+  }
+}

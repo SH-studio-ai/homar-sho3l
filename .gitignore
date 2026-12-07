@@ -1,0 +1,9 @@
+# Temporary verification snapshots and API error logs
+build/verify/
+build/preview_*.png
+build/omni/resp_*.json
+build/omni/uploaded_uris.json
+build/fonts/
+*.log
+.DS_Store
+Thumbs.db

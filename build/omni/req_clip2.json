@@ -1,0 +1,26 @@
+{
+  "model": "gemini-omni-1.2-flash",
+  "input": [
+    {
+      "type": "image",
+      "uri": "https://generativelanguage.googleapis.com/files/dap5p74te4h2",
+      "mime_type": "image/jpeg"
+    },
+    {
+      "type": "image",
+      "uri": "https://generativelanguage.googleapis.com/files/9qm9hxnntqah",
+      "mime_type": "image/jpeg"
+    },
+    {
+      "type": "text",
+      "text": "Use the first image as the starting frame and the second image as the final frame in a single unbroken 2D hand-drawn crayon and colored pencil sketch animation on a pure solid white background (preserve rough black ink outlines and sketchy crayon shading, no 3D rendering, no realistic textures). [0-2s] The tired grey donkey and animal coworkers type busily at their desks. [2-4s] Suddenly the white floor trembles violently with intense handheld earthquake camera shake and jagged black ink cracks split open across the white ground as papers jitter. [4-7.5s] Massive heavy rough-hewn grey stone blocks erupt explosively upward out of the cracked white floor with flying sketchy stone pebbles, billowing grey crayon dust clouds, and dramatic shadows, stacking and slamming into the giant towering ancient monolithic stone idol spelling AI. [7.5-10s] The camera executes a dramatic low-angle cinematic tilt-up and pull-back revealing the colossal stone AI towering over the office as papers scatter into the air and the grey donkey, brown owl, orange squirrel, brown monkey, and crowned lion recoil backward throwing their arms up in pure shock with wide eyes and dropped jaws. Sound design: cheerful typing abruptly interrupted by deep rumbling earthquake, loud cracking and grinding boulders, colossal booming stone monolith slam, and dramatic stunned silence. No dialogue, no text except the stone letters AI."
+    }
+  ],
+  "response_format": {
+    "type": "video",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": "10s",
+    "delivery": "uri"
+  }
+}

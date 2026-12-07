@@ -1,0 +1,21 @@
+{
+  "model": "gemini-omni-1.2-flash",
+  "input": [
+    {
+      "type": "image",
+      "uri": "https://generativelanguage.googleapis.com/files/dap5p74te4h2",
+      "mime_type": "image/jpeg"
+    },
+    {
+      "type": "text",
+      "text": "Use this image as the starting frame. In a single unbroken 2D hand-drawn crayon and colored pencil sketch animation on a pure solid white background, preserve the exact character designs, rough black ink outlines, and imperfect sketchy crayon shading (no 3D rendering, no realistic textures, no camera lens blur). Cinematic smooth dolly push-in gliding across the lively white-void office toward the tired grey donkey at his wooden desk. The grey donkey's hooves rapidly hammer his keyboard with energetic cartoon arm motion, his tired eyes blink, his long upright and floppy pink-lined ears bounce as tiny sketchy sweat drops pop off his forehead, and papers rustle on his tall stacks. In the background, the brown owl, orange squirrel, grinning brown monkey, and crowned yellow-orange lion enthusiastically type, bob their heads, and work hard at their desks while colorful hand-drawn crayon confetti scribbles and creative stars gently swirl and sparkle around them. Sound design: rhythmic upbeat mechanical keyboard clacking, soft paper rustling, and lighthearted creative sparkle chimes. No dialogue, no on-screen text."
+    }
+  ],
+  "response_format": {
+    "type": "video",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": "10s",
+    "delivery": "uri"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "model": "gemini-omni-1.2-flash",
+  "input": [
+    {
+      "type": "image",
+      "uri": "https://generativelanguage.googleapis.com/files/nzk0aae52aae",
+      "mime_type": "image/jpeg"
+    },
+    {
+      "type": "image",
+      "uri": "https://generativelanguage.googleapis.com/files/yarc9mznm0t6",
+      "mime_type": "image/jpeg"
+    },
+    {
+      "type": "text",
+      "text": "Use the first image as the starting frame and the second image as the final frame in a single unbroken 2D hand-drawn crayon and colored pencil sketch animation on a pure solid white background (preserve rough black ink outlines and sketchy crayon shading, no 3D rendering, no realistic textures). IMPORTANT: Keep the top 22 percent of the frame directly above the giant stone AI completely clean pure solid empty white with NO on-screen text or timers drawn there. [0-4s] Energetic medium cinematic shot pushing slightly toward the elderly grey donkey with white beard, round glasses, and brown wooden walking cane standing angrily in the foreground. He furiously waves his hoof at the terrified prostrating coworkers and bangs his wooden cane on the floor, his mouth animating expressively as he shouts angrily in Egyptian Arabic: 'اقروا الكود! اقروا الكود!' while sketchy black anger lines vibrate around his head. [4-6.8s] Suddenly he stops mid-shout, freezes completely, and slowly tilts his head straight up looking toward the empty top white space above the stone AI as a dramatic red alert glow flickers down across his glasses and face; his angry expression rapidly melts into sheer panic, sadness, and total defeat. [6.8-10s] His wooden walking cane slips out of his hoof and clatters onto the white floor, tears and blue sweat drops pop around his face, his ears droop, and he collapses completely flat onto his stomach next to the prostrating coworkers as the camera gently pulls back to frame the comedic defeat. Sound design: wooden cane taps, angry grumpy elderly Egyptian Arabic voice shouting 'اقروا الكود! اقروا الكود!', sudden dramatic alert ding followed by fast stressful mechanical clock tick-tock ticking rapidly, wooden cane clattering on floor, comedic belly-flop thud, and a short sad defeat sigh. No written text or speech bubbles anywhere in the video."
+    }
+  ],
+  "response_format": {
+    "type": "video",
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": "10s",
+    "delivery": "uri"
+  }
+}
