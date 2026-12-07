@@ -1,7 +1,8 @@
 ﻿$ErrorActionPreference = "Stop"
-$ws = "d:\Download\homar_sho3'l"
+$epDir = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
+$ws = $epDir
 $ffmpeg = "C:\Users\karam_mohamed\.gemini\antigravity\brain\328ce3e6-a3db-4ebf-b7c7-b5fd9df0d5ce\scratch\tools\ffmpeg-9.1-essentials_build\bin\ffmpeg.exe"
-$verifyDir = "$ws\build\verify"
+$verifyDir = "$epDir\build\verify"
 New-Item -ItemType Directory -Force -Path $verifyDir | Out-Null
 
 $csharp = @'
@@ -927,8 +928,8 @@ public class HomarVideoProducer
         string s4aPath = Path.Combine(ws, "scenes", "scene4a_elder_shouting.jpg");
         string s4bPath = Path.Combine(ws, "scenes", "scene4b_elder_defeated.jpg");
         string aiAssetPath = Path.Combine(ws, "assets", "asset_stone_ai.jpg");
-        string wavPath = Path.Combine(ws, "build", "soundtrack.wav");
-        string outMp4 = Path.Combine(ws, "homar_sho3l_ai_short_9x16.mp4");
+        string wavPath = Path.Combine(ws, "audio", "soundtrack.wav");
+        string outMp4 = Path.Combine(ws, "output", "homar_sho3l_ai_short_9x16.mp4");
         string verifyDir = Path.Combine(ws, "build", "verify");
 
         Console.WriteLine("[1/3] Rebuilding clean Scene 3 with iconic stone AI...");

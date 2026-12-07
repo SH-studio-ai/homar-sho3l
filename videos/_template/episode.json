@@ -1,0 +1,30 @@
+{
+  "episode_id": "NNN_episode_slug",
+  "title_ar": "عنوان الحلقة بالعربي",
+  "title_en": "Episode English Title",
+  "format": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "fps": 30
+  },
+  "characters": [
+    "donkey_worker"
+  ],
+  "episode_assets": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "title_ar": "المشهد الأول",
+      "duration_sec": 10,
+      "characters": ["donkey_worker"],
+      "episode_assets": [],
+      "keyframe_start": "scenes/scene1.jpg",
+      "keyframe_end": null,
+      "camera_move": "Slow dolly push-in",
+      "arabic_overlays": [],
+      "sfx": [],
+      "prompt": "2D hand-drawn crayon and colored pencil sketch animation on a pure solid white background (#FFFFFF), rough black ink outlines, imperfect sketchy shading, minimalist whiteboard animation style, no 3D rendering, no realistic textures. [DESCRIBE SCENE 1 ACTION HERE]"
+    }
+  ],
+  "output": "output/NNN_episode_slug_9x16.mp4"
+}

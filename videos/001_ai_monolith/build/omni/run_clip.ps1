@@ -7,7 +7,8 @@ $ErrorActionPreference = "Stop"
 $key = [Environment]::GetEnvironmentVariable("GEMINI_API_KEY", "User")
 if (-not $key) { throw "GEMINI_API_KEY not found in User environment" }
 
-$respFile = "d:\Download\homar_sho3'l\build\omni\resp_$ClipName.json"
+$epDir = Split-Path -Parent (Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path))
+$respFile = Join-Path $epDir "build\omni\resp_$ClipName.json"
 Write-Output "[$ClipName] Calling Gemini Omni 1.2 Flash Interactions API..."
 
 $httpCode = curl.exe -sS -m 900 -X POST `

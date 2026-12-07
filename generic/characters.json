@@ -1,0 +1,77 @@
+{
+  "channel": "حمار شغل (Homar Sho3'l)",
+  "style_prompt": "2D hand-drawn crayon and colored pencil sketch animation on a pure solid white background (#FFFFFF), rough black ink outlines, imperfect sketchy shading, minimalist whiteboard animation style, no 3D rendering, no realistic textures, no wooden table, no paper borders.",
+  "default_format": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "alternate_aspect_ratio": "16:9"
+  },
+  "world_reference": "generic/world/office_world_map.jpg",
+  "characters": [
+    {
+      "id": "donkey_worker",
+      "name_ar": "حمار شغل",
+      "role": "Protagonist / Overworked Employee",
+      "reference_images": [
+        "generic/characters/donkey_worker.jpg",
+        "generic/characters/donkey_worker_papers.jpg"
+      ],
+      "prompt_snippet": "tired thin grey donkey shaded with rough grey crayon and black ink outlines, one upright ear and one floppy bent ear with light pink inner ears, messy black hair tuft and short black mane, white oval muzzle, droopy tired eyes with eyebags, light-blue sweat drops, black hooves"
+    },
+    {
+      "id": "donkey_elder",
+      "name_ar": "الحمار العجوز",
+      "role": "Senior Veteran / Old Guard",
+      "reference_images": [
+        "generic/characters/donkey_elder.jpg"
+      ],
+      "prompt_snippet": "elderly grey donkey matching the base donkey design, aged with a messy sketchy white beard, small round black-ink glasses, slightly hunched posture, brown wooden walking cane"
+    },
+    {
+      "id": "owl_tech",
+      "name_ar": "البومة - مدير التقنية",
+      "role": "Tech Manager / CTO",
+      "reference_images": [
+        "generic/characters/owl_tech.jpg"
+      ],
+      "prompt_snippet": "round brown cartoon owl with rough black ink outlines, giant wide black-outlined eyes, small yellow beak, sketchy brown crayon feathers with U-marked tan chest, tiny stick feet"
+    },
+    {
+      "id": "squirrel_finance",
+      "name_ar": "السنجاب - مدير المالية",
+      "role": "Finance Manager",
+      "reference_images": [
+        "generic/characters/squirrel_finance.jpg"
+      ],
+      "prompt_snippet": "intense orange cartoon squirrel shaded in sketchy orange crayon with black ink outlines, huge fluffy curled orange tail, round ears, sharp eyebrows"
+    },
+    {
+      "id": "lion_boss",
+      "name_ar": "الأسد - المدير",
+      "role": "The Boss",
+      "reference_images": [
+        "generic/characters/lion_boss.jpg"
+      ],
+      "prompt_snippet": "bossy yellow cartoon lion with spiky orange crayon mane, small tilted yellow crown on top of his head, stern frowning face, yellow body and tail with orange tuft"
+    },
+    {
+      "id": "monkey_hr",
+      "name_ar": "القرد - الموارد البشرية",
+      "role": "HR Manager",
+      "reference_images": [
+        "generic/characters/monkey_hr.jpg"
+      ],
+      "prompt_snippet": "cheeky brown cartoon monkey shaded in brown crayon with black ink outlines, light tan muzzle and inner ears, wide toothy grin, long curled tail"
+    },
+    {
+      "id": "turtle_legal",
+      "name_ar": "السلحفاة - الشؤون القانونية",
+      "role": "Legal Department",
+      "reference_images": [
+        "generic/characters/turtle_legal.jpg"
+      ],
+      "prompt_snippet": "lazy green cartoon turtle with sleepy half-closed eyes, green crayon body and shell wrapped in tangled red crayon scribbles (red tape)"
+    }
+  ]
+}

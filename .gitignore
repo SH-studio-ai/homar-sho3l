@@ -1,4 +1,9 @@
-# Temporary verification snapshots and API error logs
+# Temporary verification snapshots, API response logs, and downloaded fonts
+videos/*/build/verify/
+videos/*/build/preview_*.png
+videos/*/build/omni/resp_*.json
+videos/*/build/omni/uploaded_uris.json
+videos/*/build/fonts/
 build/verify/
 build/preview_*.png
 build/omni/resp_*.json

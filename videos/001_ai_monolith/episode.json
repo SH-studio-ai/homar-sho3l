@@ -1,0 +1,82 @@
+{
+  "episode_id": "001_ai_monolith",
+  "title_ar": "صنم الـ AI وميعاد التسليم",
+  "title_en": "The Stone AI Monolith & Deadline",
+  "format": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "fps": 30
+  },
+  "characters": [
+    "donkey_worker",
+    "donkey_elder",
+    "owl_tech",
+    "squirrel_finance",
+    "lion_boss",
+    "monkey_hr"
+  ],
+  "episode_assets": [
+    {
+      "id": "stone_ai_monolith",
+      "description": "Giant rough-hewn grey stone blocks spelling 'AI' like an ancient idol",
+      "path": "assets/asset_stone_ai.jpg"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "title_ar": "العمل بجد وإبداع في الفراغ الأبيض",
+      "duration_sec": 10,
+      "characters": ["donkey_worker", "owl_tech", "squirrel_finance", "lion_boss", "monkey_hr"],
+      "keyframe_start": "scenes/scene1_working.jpg",
+      "keyframe_end": null,
+      "camera_move": "Smooth dolly push-in toward the grey donkey typing at his desk",
+      "arabic_overlays": [],
+      "sfx": ["fast mechanical keyboard typing", "paper rustling", "playful sparkle chimes"],
+      "prompt": "2D hand-drawn crayon and ink sketch animation on a pure white void background. The tired grey donkey sits at his wooden desk surrounded by stacks of paper, typing rapidly and working hard alongside his animal coworkers (an owl, a squirrel, a monkey, and a lion) at their desks. Colorful little confetti scribbles and creative sparkles float around them as they work enthusiastically. Rough colored pencil shading, black ink lines."
+    },
+    {
+      "scene_number": 2,
+      "title_ar": "اهتزاز الأرض وصعود AI كإله حجري",
+      "duration_sec": 10,
+      "characters": ["donkey_worker", "owl_tech", "squirrel_finance", "lion_boss", "monkey_hr"],
+      "episode_assets": ["stone_ai_monolith"],
+      "keyframe_start": "scenes/scene1_working.jpg",
+      "keyframe_end": "scenes/scene2_ai_erupting.jpg",
+      "camera_move": "Violent handheld earthquake shake into dramatic low-angle tilt-up",
+      "arabic_overlays": [],
+      "sfx": ["deep earthquake rumble", "cracking stone boulders", "colossal stone monolith slam"],
+      "prompt": "2D hand-drawn crayon and ink sketch animation on a pure white background. Suddenly, the white floor shakes violently with sketchy black motion lines. Massive, heavy rough-hewn grey stone blocks erupt upward from the ground, forming giant towering stone letters spelling 'AI' like a monolithic ancient idol. Dramatic sketchy shadows cast over the office desks, the grey donkey and the animal coworkers freeze in shock looking up at the giant stone 'AI'."
+    },
+    {
+      "scene_number": 3,
+      "title_ar": "الانبطاح والخوف أمام الكمبيوتر",
+      "duration_sec": 10,
+      "characters": ["donkey_worker", "owl_tech", "squirrel_finance", "lion_boss", "monkey_hr"],
+      "episode_assets": ["stone_ai_monolith"],
+      "keyframe_start": "scenes/scene3_prostrating.jpg",
+      "keyframe_end": null,
+      "camera_move": "Slow ominous crane-down from towering stone AI to prostrating coworkers",
+      "arabic_overlays": [],
+      "sfx": ["ominous low hum", "frantic panicked typing", "cartoon sweat-drop pops"],
+      "prompt": "2D hand-drawn crayon and ink sketch animation on a pure white background. All the office characters, led by the grey donkey, are lying flat on their stomachs (prostrating) on the white floor in extreme fear and panic, trembling with sketchy sweat drops flying off their heads. While lying flat on the ground, they nervously reach up to type on their computer keyboards in front of the towering stone 'AI' monument."
+    },
+    {
+      "scene_number": 4,
+      "title_ar": "دخول العجوز ومؤقت ميعاد التسليم ثم الهزيمة",
+      "duration_sec": 10,
+      "characters": ["donkey_elder", "donkey_worker", "owl_tech", "squirrel_finance", "lion_boss", "monkey_hr"],
+      "episode_assets": ["stone_ai_monolith"],
+      "keyframe_start": "scenes/scene4a_elder_shouting.jpg",
+      "keyframe_end": "scenes/scene4b_elder_defeated.jpg",
+      "camera_move": "Energetic push-in on shouting elder, quick pull-back as cane drops and he collapses",
+      "arabic_overlays": [
+        { "type": "speech_bubble", "text": "اقروا الكود! اقروا الكود!", "time_range": "0.3s-3.0s" },
+        { "type": "countdown_timer", "text": "ميعاد التسليم", "countdown": "00:05->00:00", "time_range": "3.0s-10.0s" }
+      ],
+      "sfx": ["wooden cane taps", "angry shout", "alert ding", "rapid clock tick-tock", "cane clatter", "belly-flop thud", "sad trombone"],
+      "prompt": "2D hand-drawn crayon and ink sketch animation on a pure white background. Keep top 22% empty solid white for post-production timer. Elderly grey donkey with white beard, glasses, and cane enters shouting angrily at the prostrating workers, then stops, looks up in shock, drops his cane, and collapses flat on his stomach in total defeat."
+    }
+  ],
+  "output": "output/homar_sho3l_ai_short_9x16.mp4"
+}
